@@ -69,7 +69,7 @@ export default function LandingPage() {
           handle: "@cliente",
           testimonial: "Atendimento nota 10 com uma profissional dedicada e educada.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-messy-makeup-products-table_23-2149363784.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-messy-makeup-products-table_23-2149363784.jpg?_wi=1",
           imageAlt: "elegant salon interior modern hair",
         },
         {
@@ -77,7 +77,7 @@ export default function LandingPage() {
           handle: "@cliente",
           testimonial: "Ambiente muito aconchegante e profissional incrível.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-posing-with-photo-tape-red-background_114579-60942.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-posing-with-photo-tape-red-background_114579-60942.jpg?_wi=1",
           imageAlt: "elegant salon interior modern hair",
         },
         {
@@ -85,7 +85,7 @@ export default function LandingPage() {
           handle: "@cliente",
           testimonial: "Excelente profissional, rápida e caprichosa.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/make-up-artist-work-her-beauty-visage-studio-salon-woman-professional-make-up-master-beauty-club-concept_627829-9066.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/make-up-artist-work-her-beauty-visage-studio-salon-woman-professional-make-up-master-beauty-club-concept_627829-9066.jpg?_wi=1",
           imageAlt: "elegant salon interior modern hair",
         },
         {
@@ -111,7 +111,7 @@ export default function LandingPage() {
           href: "https://wa.me/5500000000000",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-messy-makeup-products-table_23-2149363784.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-messy-makeup-products-table_23-2149363784.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/flower-shop-collection-concept_23-2151921106.jpg",
@@ -207,7 +207,7 @@ export default function LandingPage() {
           content: "Profissionalismo reconhecido por quem entende de beleza e valoriza um atendimento impecável.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/make-up-artist-work-her-beauty-visage-studio-salon-woman-professional-make-up-master-beauty-club-concept_627829-9066.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/make-up-artist-work-her-beauty-visage-studio-salon-woman-professional-make-up-master-beauty-club-concept_627829-9066.jpg?_wi=2"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -225,7 +225,7 @@ export default function LandingPage() {
           quote: "Atendimento nota 10 com uma profissional dedicada e educada.",
           tag: "Excelente",
           avatarSrc: "http://img.b2bpic.net/free-photo/two-women-taking-selfie-together-after-session-shopping_23-2148673258.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-messy-makeup-products-table_23-2149363784.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-messy-makeup-products-table_23-2149363784.jpg?_wi=3",
           imageAlt: "smiling woman beauty salon portrait",
         },
         {
@@ -236,7 +236,7 @@ export default function LandingPage() {
           quote: "Ambiente muito aconchegante e profissional incrível.",
           tag: "Adorei",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-smiling-redhaired-woman-sitting-windowsill_231208-14235.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-posing-with-photo-tape-red-background_114579-60942.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-posing-with-photo-tape-red-background_114579-60942.jpg?_wi=2",
           imageAlt: "smiling woman beauty salon portrait",
         },
         {
@@ -247,7 +247,7 @@ export default function LandingPage() {
           quote: "Excelente profissional, rápida e caprichosa.",
           tag: "Recomendo",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-portrait-blissful-fair-haired-girl-with-sincere-smile-posing-her-birthday-blue-eyed-lady-with-blonde-curly-hair-enjoying-photoshoot-with-party-balloons-laughing_197531-21415.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/make-up-artist-work-her-beauty-visage-studio-salon-woman-professional-make-up-master-beauty-club-concept_627829-9066.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/make-up-artist-work-her-beauty-visage-studio-salon-woman-professional-make-up-master-beauty-club-concept_627829-9066.jpg?_wi=3",
           imageAlt: "smiling woman beauty salon portrait",
         },
         {
